@@ -4,6 +4,8 @@ path=(
   $HOME/.local/bin
   $HOME/.bun/bin
   $HOME/.homebrew/bin
+  $HOME/.local/go/bin
+  $HOME/go/bin
   $path
 )
 export PATH
@@ -114,3 +116,4 @@ source $HOME/.officerc
 
 # Stop auto update on every brew run
 export HOMEBREW_NO_AUTO_UPDATE=1
+export HOMEBREW_CASK_OPTS="--appdir=~/Applications"
